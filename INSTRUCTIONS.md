@@ -22,7 +22,7 @@ Here is the list of things to do:
 
 5) Users are reporting that the bulk import is not working properly, it fails sometimes and when they try to run again, some ads appear twice, propose a fix.
 
-6) A user can now publish at most 5 ads per rolling 24 hours through `POST /ads`, implement this quota. It does not apply to the bulk import.
+6) A user can now publish at most 5 ads per rolling 24 hours through `POST /ads`, implement this quota. This quota is only relevant for the manual creation: the bulk import should be considered a complete separate process.
 
 The complexity is more or less increasing with each item, do not beat yourself up if you miss some things.
 
